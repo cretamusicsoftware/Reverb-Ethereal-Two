@@ -1,0 +1,80 @@
+:root {
+  --pedal-color: #1e293b;
+  --gold: #fde047;
+  --glow: #60a5fa;
+}
+
+body {
+  background: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+.pedal-chassis {
+  width: 320px;
+  background: var(--pedal-color);
+  padding: 40px;
+  border-radius: 20px;
+  border: 2px solid #334155;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  text-align: center;
+}
+
+.brand {
+  font-weight: 900;
+  font-size: 2rem;
+  color: white;
+  letter-spacing: 5px;
+}
+.model {
+  color: var(--glow);
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  margin-bottom: 30px;
+}
+
+.knob-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+.knob label {
+  display: block;
+  font-size: 10px;
+  color: #94a3b8;
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+input[type="range"] {
+  width: 100%;
+  accent-color: var(--gold);
+}
+
+.led {
+  width: 12px;
+  height: 12px;
+  background: #334155;
+  border-radius: 50%;
+  margin: 20px auto;
+  transition: 0.3s;
+}
+.led.active {
+  background: var(--gold);
+  box-shadow: 0 0 15px var(--gold);
+}
+
+#bypass-btn {
+  background: #0f172a;
+  color: white;
+  border: 1px solid #334155;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
